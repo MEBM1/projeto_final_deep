@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+
+# Datasets, crops, poses, weights and outputs
+/data/JAAD/
+/data/jaad_crops/
+/data/output_pifpaf_01_2k30/
+/data/generated/
+/data/poses/
+/looking/output/
+*.p
+*.tar.gz

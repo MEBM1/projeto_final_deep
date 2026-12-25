@@ -1,0 +1,6 @@
+Iteration,Category,Group,Correct Predictions,Incorrect Predictions
+9,Age,1,155,48
+9,Age,2,1545,487
+9,Age,3,141,155
+9,Gender,1,1080,366
+9,Gender,2,761,324
